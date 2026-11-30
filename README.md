@@ -19,7 +19,7 @@ Bengaluru, India · [Portfolio](https://portfolio.vinaykr.workers.dev/) · [Link
 <td width="45%" valign="top">
 
 #### **Medha Innovations**
-*Founding Engineer (Mar 2026 – Sep 2026)*
+*Founding Engineer (Mar 2026 – Nov 2026)*
 * Engineered modular Go backend with PostgreSQL/PostGIS, Redis, and WebSockets.
 * Architected geospatial models reducing spatial query latencies by 35%.
 * Built two-node Linux production baseline with Docker, Nginx, and automated daily backups.
