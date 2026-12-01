@@ -26,24 +26,15 @@ Full Stack Engineer with **3.5+ years** of experience building high-concurrency 
 
 #### **Medha Innovations**
 *Founding Full-Stack Engineer (Mar 2026 – Nov 2026) · Bengaluru, India*
-* Architected a 21-domain Go modular monolith (`Chi`, `pgx`, ~49.5K LOC) and Angular / TypeScript interfaces across ~50 SQL migrations with domain interfaces, `slog` logging, RFC 7807 errors, and RS256 JWT RBAC.
-* Built a context-propagated PostgreSQL transaction executor with row-level locking preventing double bookings, plus PostGIS (`GIST`) spatial discovery and keyset pagination sustaining `<300 ms` p95 REST latency.
-* Engineered a scalable WebSocket chat gateway using Go goroutines, bounded worker pools, graceful shutdown, and Redis Pub/Sub fan-out across pods, paired with Angular Reactive Forms & RxJS streams.
-* Automated multi-environment CI/CD & GitOps via GitHub Actions, Docker, Kustomize, and Argo CD on Kubernetes (`k3s`), Sealed Secrets, default-deny NetworkPolicies, and Traefik.
+
 
 #### **Liminal Custody**
 *Software Engineer - Full Stack (Nov 2025 – Mar 2026) · Bengaluru, India*
-* Engineered distributed MPC threshold signing across Node.js (`liminal-node-api`), LiminalJs, and `@lmnl/cloudsigner` with Azure Key Vault (ECDSA EVM/BTC, EdDSA Solana/Stellar), using Redis TTL session locks and idempotent rounds to prevent stuck sessions or double-signing.
-* Built a short-circuiting Firewall Policy Engine (Node.js + Angular) evaluating per-org/wallet rules (allow/blocklists, velocity limits, IP/time/geo rules, FATF Travel Rule, async TRM Labs risk screening with fallback timeouts) with Redis caching and an Angular policy module.
-* Implemented layered multi-tenant Auth0 JWT middleware (`AsyncLocalStorage` context, composable RBAC & IP allowlist guards) with Redis nonce replay protection for step-up 2FA, plus Angular guards, interceptors, and RxJS `BehaviorSubject` org switching.
+
 
 #### **Light & Wonder**
 *Senior Associate Software Engineer (Mar 2023 – Jul 2025) · Bengaluru, India*  
-*(Promoted from Associate Software Engineer & Full-Stack Intern)*
-* Built high-throughput Go (Golang) telemetry-ingestion services and C# / .NET Core APIs for **CONNEXUS**, a real-time slot-machine tracking platform collecting status and usage events across casino floor hardware.
-* Developed C# / ASP.NET Core Web APIs for **Engage**, a cross-platform player management application powering onboarding, profile management, and unified workflows across slot machines and table games.
-* Led frontend modernization migrating legacy Angular applications to React for 2 enterprise clients, rebuilding modular reusable UI components, routing, state management, and REST API integrations.
-* Diagnosed and resolved a critical Angular / RxJS WebSocket subscription memory leak causing slot-machine terminals to hang after ~1 hour of operation, restoring multi-day hardware uptime.
+
 
 </td>
 <td width="48%" valign="top">
