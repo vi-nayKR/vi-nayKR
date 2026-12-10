@@ -30,7 +30,7 @@ MPC threshold signing (`Node.js`, Azure Key Vault, Redis locks), Firewall Policy
 
 #### **Light & Wonder**
 *Senior Associate Software Engineer (Mar 2023 – Jul 2025) · Bengaluru, India*  
-Go telemetry ingestion & C#/.NET Core APIs (`CONNEXUS`, `Engage`), Angular-to-React migrations, RxJS WebSocket memory leak fix.
+Go telemetry ingestion & C#/.NET Core APIs (`CONNEXUS`, `Engage`), AngularJS-to-Angular & Angular-to-React migrations, RxJS WebSocket memory leak fix.
 
 </td>
 <td width="52%" valign="top">
@@ -43,7 +43,7 @@ Go telemetry ingestion & C#/.NET Core APIs (`CONNEXUS`, `Engage`), Angular-to-Re
 *Go, PostgreSQL, Redis, gRPC, NATS JetStream, Docker* — [vi-nayKR/payments](https://github.com/vi-nayKR/payments)
 
 #### **[Cloud-Native Kubernetes Resilience Suite](https://github.com/vi-nayKR/k8s-resilience)**
-*Go, Kubernetes, Kustomize, Conftest/Rego, Chaos Playbooks* — [vi-nayKR/k8s-resilience](https://github.com/vi-nayKR/k8s-resilience)
+*Scratch Go probe service, 19 Conftest/Rego CI checks, 7 kind game days, 5s preStop drain fix* — [vi-nayKR/k8s-resilience](https://github.com/vi-nayKR/k8s-resilience)
 
 #### **[Market-Data Terminal & ML Research](https://github.com/vi-nayKR/Data-Visualization-Of-Time-Tradable-Assets-Using-ML)**
 *IEEE NMITCON 2023* — [Repo](https://github.com/vi-nayKR/Data-Visualization-Of-Time-Tradable-Assets-Using-ML)
