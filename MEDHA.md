@@ -1,6 +1,6 @@
 # Medha — Engineering Overview (Mar 2026 – Nov 2026)
 
-Medha was a **two-member bootstrapped startup** built for **pandit–yajman ceremony discovery and transparent booking**—solving price negotiation friction with verified purohits and a nominal event-based booking fee charged to pandits (free for yajmans). After building the core platform and running ground surveys, we shut it down cleanly in November 2026 due to distribution and client acquisition cost (CAC) constraints. As Co-founder and Engineer, I architected and built the Go backend, Angular frontend, and deployment infrastructure.
+Medha was a **two-member bootstrapped startup** built for **pandit–yajman ceremony discovery and transparent booking**—solving price negotiation friction with verified purohits and a nominal event-based booking fee charged to pandits (free for yajmans). After building the core platform and running ground surveys, we shut it down cleanly in November 2026 due to distribution and client acquisition cost (CAC) constraints. As Co-founder and Engineer, I architected and built the Go backend, React 19 / TypeScript web & admin apps, and deployment infrastructure.
 
 ---
 
