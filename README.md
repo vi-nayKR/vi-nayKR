@@ -42,9 +42,6 @@ Go telemetry ingestion & C#/.NET Core APIs (`CONNEXUS`, `Engage`), AngularJS-to-
 #### **[Distributed Payments & Ledger Engine](https://github.com/vi-nayKR/payments)**
 *Go, PostgreSQL, Redis, gRPC, NATS JetStream, Docker* — [vi-nayKR/payments](https://github.com/vi-nayKR/payments)
 
-#### **[Cloud-Native Kubernetes Resilience Suite](https://github.com/vi-nayKR/k8s-resilience)**
-*Scratch Go probe service, 19 Conftest/Rego CI checks, 7 kind game days, 5s preStop drain fix* — [vi-nayKR/k8s-resilience](https://github.com/vi-nayKR/k8s-resilience)
-
 #### **[Market-Data Terminal & ML Research](https://github.com/vi-nayKR/Data-Visualization-Of-Time-Tradable-Assets-Using-ML)**
 *IEEE NMITCON 2023* — [Repo](https://github.com/vi-nayKR/Data-Visualization-Of-Time-Tradable-Assets-Using-ML)
 
