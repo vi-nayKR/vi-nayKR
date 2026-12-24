@@ -18,26 +18,28 @@ Full Stack Engineer with **3+ years** of experience building high-concurrency **
 
 <table>
 <tr>
-<th width="48%" align="left">Professional Experience</th>
-<th width="52%" align="left">Projects & Bootstrapped Startup</th>
+<th width="55%" align="left">Experience</th>
+<th width="45%" align="left">Projects</th>
 </tr>
 <tr>
-<td width="48%" valign="top">
-
-#### **Liminal Custody**
-*Software Engineer - Full Stack (Nov 2025 – Mar 2026) · Bengaluru, India*  
-MPC threshold signing (`Node.js`, Azure Key Vault, Redis locks), Firewall Policy Engine, multi-tenant Auth0 RBAC & 2FA.
-
-#### **Light & Wonder**
-*Senior Associate Software Engineer (Mar 2023 – Jul 2025) · Bengaluru, India*  
-Go telemetry ingestion & C#/.NET Core APIs (`CONNEXUS`, `Engage`), AngularJS-to-Angular & Angular-to-React migrations, RxJS WebSocket memory leak fix.
-
-</td>
-<td width="52%" valign="top">
+<td width="55%" valign="top">
 
 #### **[Medha — Pandit & Yajman Discovery Platform](MEDHA.md)**
-*2-Member Bootstrapped Startup (Mar 2026 – Nov 2026, shut down)*  
-*Repos:* [medha-platform-api](https://github.com/vi-nayKR/medha-platform-api) · [medha-platform-infra](https://github.com/vi-nayKR/medha-platform-infra)
+*2-Member Bootstrapped Startup (Mar 2026 – Nov 2026)*  
+Go (`Chi`, `pgx`), React 19, TypeScript, PostgreSQL (`PostGIS`), Redis, k3s, Argo CD — [medha-platform-api](https://github.com/vi-nayKR/medha-platform-api) · [medha-platform-infra](https://github.com/vi-nayKR/medha-platform-infra)
+
+#### **Software Engineer - Full Stack — Liminal Custody**
+*Nov 2025 – Mar 2026*  
+MPC threshold signing (`Node.js`, Azure Key Vault, Redis locks), Firewall Policy Engine, multi-tenant Auth0 RBAC & 2FA.
+
+#### **Senior Associate Software Engineer — Light & Wonder**
+*Aug 2023 – Jul 2025*  
+Go telemetry ingestion & C#/.NET Core APIs (`CONNEXUS`, `Engage`), AngularJS-to-Angular & Angular-to-React migrations, RxJS WebSocket memory leak fix.
+
+*Software Engineering Intern (Mar 2023 – Jul 2023)* — 16-week Full Stack engineering internship converted to Associate Software Engineer.
+
+</td>
+<td width="45%" valign="top">
 
 #### **[Distributed Payments & Ledger Engine](https://github.com/vi-nayKR/payments)**
 *Go, PostgreSQL, Redis, gRPC, NATS JetStream, Docker* — [vi-nayKR/payments](https://github.com/vi-nayKR/payments)
