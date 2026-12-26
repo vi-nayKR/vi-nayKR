@@ -3,7 +3,7 @@
 **Backend & Distributed Systems Engineer** — Go (Golang) · PostgreSQL · Redis · Node.js · TypeScript  
 Bengaluru, India · **Immediate joiner** · [Portfolio](https://portfolio.vinaykr.workers.dev/) · [LinkedIn](https://linkedin.com/in/vi-naykr) · [Email](mailto:vinayravindranatha@gmail.com)
 
-I build backend services for workflows where retries, concurrency, and failure matter. I have **~2 years 4 months** in salaried full-time roles, a **16-week internship**, and **~9 months** co-founding and building Medha (**3+ years** of hands-on engineering including internship and founder work).
+I build backend services for workflows where retries, concurrency, and failure matter. 
 
 I started at **Light & Wonder** building Go telemetry ingestion and C#/.NET Core APIs for casino operations. At **Liminal Custody** I worked on transaction screening, signing workflows, and multi-tenant access controls in Node.js and TypeScript. Most recently I co-founded **Medha** and built its Go booking, geospatial matching, and chat backend; we closed it in November 2026 because customer acquisition cost was too high relative to revenue per booking. I am looking for a long-term backend role in Bengaluru where I can own services through production.
 
